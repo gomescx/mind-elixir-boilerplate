@@ -1,0 +1,13 @@
+{
+  "name": "mind-elixir3x-react-18x",
+  "version": "1.0.0",
+  "description": "",
+  "keywords": [],
+  "homepage": "https://codesandbox.io/s/zzloxr09mp",
+  "main": "index.js",
+  "dependencies": {
+    "mind-elixir": "5.0.0",
+    "react": "19.1.0",
+    "react-dom": "19.1.0"
+  }
+}
